@@ -1,0 +1,727 @@
+/* ========
+全域
+======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #333;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+p {
+  font-size: 1rem;
+}
+
+/* 手機板樣式 */
+
+/* ========
+HEADER區塊
+======== */
+.header {
+  background-color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  padding: 12px 0px;
+  width: 100%;
+  height: 80px;
+  position: relative;
+  z-index: 666;
+}
+
+.logo {
+  width: 50px;
+  text-align: center;
+  color: #fff;
+  margin-left: 24px;
+}
+
+.menu-icon {
+  padding: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 24px;
+}
+
+.menu-icon > a {
+  color: #fff;
+}
+
+.icon-align-justify {
+  color: #ffffff;
+}
+
+/* ========
+NAV區塊
+======== */
+.nav {
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background-color: #333;
+}
+
+.nav-item {
+  display: block;
+  list-style: none;
+  padding: 12px;
+  text-align: center;
+  border-top: 1px solid #494949;
+}
+
+.nav-item > a {
+  text-decoration: none;
+  display: block;
+  color: #fff;
+}
+
+/* ========
+HERO區塊
+======== */
+.hero {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-info {
+  margin: 12px;
+  position: absolute;
+  z-index: 111;
+}
+
+.hero-info > h2 {
+  text-shadow: none;
+}
+
+/* 動畫樣式 */
+.circle1 {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: 30%;
+  left: 60%;
+  border-radius: 50%;
+  border: 12px solid #aa4477;
+  z-index: -1;
+  animation: move 10s ease-in infinite;
+}
+
+.circle2 {
+  position: absolute;
+  margin-left: 40%;
+  margin-top: 40%;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 10px solid #f08ef0;
+  animation: move2 10s ease-in infinite;
+}
+
+.triangle {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: -20%;
+  left: -20%;
+  border-left: 200px solid transparent;
+  border-right: 200px solid transparent;
+  border-bottom: 400px solid rgb(71, 255, 215);
+  transform: rotate(180deg);
+  animation: spin 10s ease infinite;
+}
+
+@keyframes move {
+  0% {
+    left: 70%;
+    top: 10%;
+  }
+  50% {
+    left: 60%;
+    top: 20%;
+  }
+  70% {
+    left: 60%;
+    top: 15%;
+  }
+  100% {
+    left: 70%;
+    top: 10%;
+  }
+}
+
+@keyframes move2 {
+  0% {
+    margin-top: 40%;
+    margin-left: 40%;
+  }
+  50% {
+    margin-top: 30%;
+    margin-left: 40%;
+  }
+  70% {
+    margin-top: 35%;
+    margin-left: 40%;
+  }
+  100% {
+    margin-top: 40%;
+    margin-left: 40%;
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========
+ 關於我
+ ========*/
+.about > .div-container {
+  padding: 48px 0px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  z-index: 666;
+}
+
+/* 關於我圖片 */
+.about-img {
+  width: 80%;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+.about-imgs {
+  max-width: 100%;
+  box-shadow: -20px 20px 0px rgb(226, 162, 238);
+}
+
+/* 關於我描述 */
+.about-description {
+  width: 80%;
+}
+
+.about-description > h2 {
+  padding: 20px 0;
+}
+
+.about-profile > p {
+  line-height: 1.5rem;
+  margin-bottom: 24px;
+}
+
+/* 學歷 */
+.about-education > h3,
+.skills > h3 {
+  padding: 16px 0px 16px 0px;
+  font-size: 1.6rem;
+}
+
+.education-info > li > h4 {
+  font-size: 1.4rem;
+  padding-bottom: 8px;
+}
+
+.education-school {
+  font-size: 0.9rem;
+  color: #454545;
+}
+
+.education-info > li {
+  list-style: none;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  background-color: #e7e7e7;
+}
+
+/* 技能 */
+.skills-list {
+  list-style: none;
+}
+
+.skills-list > li {
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-content: baseline;
+}
+
+.skill-name {
+  font-weight: bold;
+  display: inline-block;
+  width: 80px;
+  margin-right: 30px;
+  font-size: 20px;
+}
+
+/* 技能條 */
+.skill-bar {
+  background-color: #ddd;
+  height: 20px;
+  border-radius: 20px;
+  display: inline-block;
+  width: 250px;
+  position: relative;
+  margin-bottom: 10px;
+  box-shadow: inset 0 2px 2px rgba(0, 0, 0, 0.1);
+}
+
+.skill-level {
+  background-color: #4caf50;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.skill-html {
+  animation: progress-html 2s ease-in-out;
+  background: linear-gradient(to right, #f26a41, #b80000);
+  width: 90%;
+}
+
+.skill-css {
+  animation: progress-css 2s ease-in-out;
+  background: linear-gradient(to right, #ff6cfd, #aa4477);
+  width: 80%;
+}
+
+.skill-js {
+  animation: progress-js 2s ease-in-out;
+  background: linear-gradient(to right, #ffe44a, #dd9000);
+  width: 70%;
+}
+
+.skill-php {
+  animation: progress-php 2s ease-in-out;
+  background: linear-gradient(to right, #41ea38, #007834);
+  width: 60%;
+}
+
+.skill-mysql {
+  animation: progress-mysql 2s ease-in-out;
+  background: linear-gradient(to right, #00bfff, #0009b5);
+  width: 65%;
+}
+
+/* 技能動畫 */
+
+@keyframes progress-html {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 90%;
+  }
+}
+
+@keyframes progress-css {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 80%;
+  }
+}
+
+@keyframes progress-js {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 70%;
+  }
+}
+
+@keyframes progress-php {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 60%;
+  }
+}
+
+@keyframes progress-mysql {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 65%;
+  }
+}
+
+/* ========
+ 工作經歷
+ ======== */
+.work-experience {
+  width: 100%;
+  padding: 24px 0px;
+  background-color: #e7e7e7;
+}
+
+.work-experience > .div-container {
+  width: 80%;
+  margin: 24px auto;
+}
+
+.work-experience-list {
+  list-style: none;
+}
+
+.work-list {
+  margin: 24px 0px;
+  border-bottom: 1px solid #b7b7b7;
+}
+
+.work-info {
+  display: flex;
+  align-items: center;
+  margin: 12px 0px;
+}
+
+.work-logo {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  margin-right: 30px;
+}
+
+.work-img {
+  max-width: 100%;
+  border-radius: 100%;
+}
+
+.work-title {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* ========
+ 作品集
+ ======== */
+.portfolio {
+  text-align: center;
+  margin: 48px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.portfolio > h2 {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.portfolio > .div-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 80%;
+  gap: 10px;
+}
+
+.portfolio-card {
+  width: 48%;
+  height: 200px;
+  max-height: 100%;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transition: transform 0.4s;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden;
+  transition: transform 0.4s;
+}
+
+.card > img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.card-back {
+  display: flex;
+  background-color: #aa4477;
+  color: #ffffff;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  transform: rotateY(180deg);
+  transition: transform 0.4s;
+}
+
+/* ========
+ 聯絡方式
+ ======== */
+.contact {
+  background-color: #aa4477;
+  padding: 12px;
+}
+
+.contact > .div-container {
+  max-width: 80%;
+  margin: 0px auto;
+}
+
+.contact p {
+  color: #ffffff;
+}
+
+.contact-information {
+  margin: 0px auto;
+  gap: 12px;
+}
+
+.info {
+  list-style: none;
+  margin-top: 24px;
+  color: #ffffff;
+}
+
+.info > li {
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+
+li > i {
+  margin-right: 12px;
+}
+
+.contact-inp {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.inp-group {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-inp input,
+.contact-inp textarea {
+  border: none;
+  border-radius: 5px;
+  background-color: #eeeeee;
+  padding: 4px;
+  font-size: 14px;
+}
+
+.btn-div {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.inp-button {
+  border: 1px solid #aaaaaa;
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+
+/* ========
+FOOTER區塊
+======== */
+.footer {
+  background-color: #333;
+  padding: 20px;
+  margin: auto;
+  text-align: center;
+  color: #fff;
+}
+
+/* 平板與電腦格式 */
+@media screen and (min-width: 768px) {
+  /* ========
+  HEADER區塊
+  ======== */
+  .header {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    padding: 12px 64px;
+  }
+
+  .menu-icon {
+    display: none;
+  }
+
+  /* ========
+  NAV區塊
+  ======== */
+  .nav {
+    width: auto;
+    margin-left: auto;
+  }
+
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .nav-item {
+    border: none;
+  }
+
+  .nav-item > a:hover {
+    color: #aa4477;
+  }
+
+  /* ========
+HERO區塊
+======== */
+
+  @keyframes move {
+    0% {
+      left: 70%;
+      top: 15%;
+    }
+    50% {
+      left: 65%;
+      top: 25%;
+    }
+    70% {
+      left: 60%;
+      top: 28%;
+    }
+    100% {
+      left: 70%;
+      top: 15%;
+    }
+  }
+
+  @keyframes move2 {
+    0% {
+      margin-top: 10%;
+      margin-left: 10%;
+    }
+    50% {
+      margin-top: 30%;
+      margin-left: 30%;
+    }
+    70% {
+      margin-top: 20%;
+      margin-left: 40%;
+    }
+    100% {
+      margin-top: 10%;
+      margin-left: 10%;
+    }
+  }
+
+  @keyframes spin {
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* ========
+ 關於我
+ ========*/
+  .about > .div-container {
+    flex-wrap: nowrap;
+  }
+
+  .about-img {
+    width: 40%;
+    margin-bottom: 0;
+    margin-left: 64px;
+  }
+
+  .about-description {
+    width: 50%;
+    margin-right: 64px;
+  }
+
+  /* ========
+ 工作經歷
+ ======== */
+
+  /* ========
+ 作品集
+ ======== */
+  .portfolio > .div-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  .portfolio-card {
+    width: 100%;
+  }
+
+  .portfolio-card:hover .card {
+    transform: rotateY(180deg);
+  }
+
+  .portfolio-card:hover .card-back {
+    transform: rotateY(0deg);
+  }
+
+  /* ========
+ 聯絡方式
+ ======== */
+  .contact-information {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .inp-button:hover {
+    background-color: #aa4477;
+    color: #ffffff;
+  }
+
+  /* ========
+FOOTER區塊
+======== */
+}
